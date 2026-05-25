@@ -1,0 +1,6 @@
+{
+  "name": "CAT SKD Polstat STIS God Level",
+  "description": "Simulasi Ujian CAT SKD God Level V2 interaktif untuk membantu persiapan masuk Politeknik Statistika STIS, khususnya program D4 Komputasi Statistika.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
